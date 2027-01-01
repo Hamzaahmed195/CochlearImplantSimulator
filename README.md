@@ -44,3 +44,19 @@ This project is a simplified educational simulation of sound processing. It does
 ## About the Developer
 
 Developed as a personal learning project to explore Python programming, digital signal processing, and cochlear implant technology.
+## Application Screenshots
+
+### Homepage
+![Homepage](homepage.png)
+
+### Speech Analysis
+![Speech Analysis](speech-analysis.png)
+
+### Frequency Channels
+![Frequency Channels](frequency-channels.png)
+
+### Channel Activity
+![Channel Activity](channel-activity.png)
+
+### Individual Channel
+![Individual Channel](individual-channel.png)
